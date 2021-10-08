@@ -40,13 +40,13 @@
 | -------------- | ----------- | --------------------- |
 | id             | integer     | not null, primary key |
 | businessId     | integer     | not null              |
-| monday         | string      |                       |
-| tuesday        | string      |                       |
-| wednesday      | string      |                       |
-| thursday       | string      |                       |
-| friday         | string      |                       |
-| saturday       | string      |                       |
-| sunday         | string      |                       |
+| monday         | string      | not null              |
+| tuesday        | string      | not null              |
+| wednesday      | string      | not null              |
+| thursday       | string      | not null              |
+| friday         | string      | not null              |
+| saturday       | string      | not null              |
+| sunday         | string      | not null              |
 | createdAt      | datetime    | not null              |
 | updatedAt      | datetime    | not null              |
 
