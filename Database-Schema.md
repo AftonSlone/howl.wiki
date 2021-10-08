@@ -22,7 +22,9 @@
 | ownerId        | integer     | not null              |
 | stateId        | integer     | not null              |
 | cityId         | integer     | not null              |
-| street         | string      |                       |
+| street         | string      | not null              |
+| info           | text        | not null              |
+| hoursId        | integer     | not null              |
 | createdAt      | datetime    | not null              |
 | updatedAt      | datetime    | not null              |
 
@@ -30,6 +32,27 @@
 * ownerId references Users
 * stateId references States
 * cityId references Cities
+* hoursId references Hours
+
+## Hours
+
+| Column Name    | Data Type   | Details               |
+| -------------- | ----------- | --------------------- |
+| id             | integer     | not null, primary key |
+| businessId     | integer     | not null              |
+| monday         | string      |                       |
+| tuesday        | string      |                       |
+| wednesday      | string      |                       |
+| thursday       | string      |                       |
+| friday         | string      |                       |
+| saturday       | string      |                       |
+| sunday         | string      |                       |
+| createdAt      | datetime    | not null              |
+| updatedAt      | datetime    | not null              |
+
+* businessId references Businesses
+
+
 
 ## Reviews
 
