@@ -2,11 +2,64 @@
 
 ## Users
 
-| Column Name    | Data Type     | Details               |
-| -------------- | ------------- | --------------------- |
-| id             | integer       | not null, primary key |
-| username       | string        | not null, unique      |
-| email          | string        | not null, unique      |
-| hashedPassword | string        | not null              |
-| createdAt      | datetime      | not null              |
-| updatedAt      | datetime      | not null              |
+| Column Name     | Data Type     | Details               |
+| --------------  | ------------- | --------------------- |
+| id              | integer       | not null, primary key |
+| username        | string        | not null, unique      |
+| email           | string        | not null, unique      |
+| hashedPassword  | string        | not null              |
+| businessAccount | boolean       | not null              |
+| createdAt       | datetime      | not null              |
+| updatedAt       | datetime      | not null              |
+
+## Businesses
+
+| Column Name    | Data Type   | Details               |
+| -------------- | ----------- | --------------------- |
+| id             | integer     | not null, primary key |
+| name           | string      | not null,             |
+| typeId         | integer     | not null              |
+| ownerId        | integer     | not null              |
+| stateId        | integer     | not null              |
+| cityId         | integer     | not null              |
+| street         | string      |                       |
+| createdAt      | datetime    | not null              |
+| updatedAt      | datetime    | not null              |
+
+* typeId references BusinesTypes 
+* ownerId references Users
+* stateId references States
+* cityId references Cities
+
+## Reviews
+
+| Column Name    | Data Type   | Details               |
+| -------------- | ----------- | --------------------- |
+| id             | integer     | not null, primary key |
+| userId         | integer     | not null              |
+| businessId     | integer     | not null              |
+| rating         | integer     | not null              |
+| text           | text        | not null              |
+| createdAt      | datetime    | not null              |
+| updatedAt      | datetime    | not null              |
+
+* userId references Users
+* businessId references Businesses
+
+## Cities
+
+| Column Name    | Data Type   | Details               |
+| -------------- | ----------- | --------------------- |
+| id             | integer     | not null, primary key |
+| city           | string      | not null              |
+| createdAt      | datetime    | not null              |
+| updatedAt      | datetime    | not null              |
+
+## States
+
+| Column Name    | Data Type   | Details               |
+| -------------- | ----------- | --------------------- |
+| id             | integer     | not null, primary key |
+| state          | string      | not null              |
+| createdAt      | datetime    | not null              |
+| updatedAt      | datetime    | not null              |
