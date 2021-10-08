@@ -24,7 +24,6 @@
 | cityId         | integer     | not null              |
 | street         | string      | not null              |
 | info           | text        | not null              |
-| hoursId        | integer     | not null              |
 | createdAt      | datetime    | not null              |
 | updatedAt      | datetime    | not null              |
 
@@ -32,7 +31,6 @@
 * ownerId references Users
 * stateId references States
 * cityId references Cities
-* hoursId references Hours
 
 ## Hours
 
@@ -74,7 +72,7 @@
 | Column Name    | Data Type   | Details               |
 | -------------- | ----------- | --------------------- |
 | id             | integer     | not null, primary key |
-| city           | string      | not null              |
+| name           | string      | not null              |
 | createdAt      | datetime    | not null              |
 | updatedAt      | datetime    | not null              |
 
@@ -83,6 +81,6 @@
 | Column Name    | Data Type   | Details               |
 | -------------- | ----------- | --------------------- |
 | id             | integer     | not null, primary key |
-| state          | string      | not null              |
+| name           | string      | not null              |
 | createdAt      | datetime    | not null              |
 | updatedAt      | datetime    | not null              |
