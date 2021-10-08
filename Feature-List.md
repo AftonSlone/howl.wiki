@@ -2,7 +2,7 @@
 
 # 1. New account creation, log in, log out, and guest/demo login
    * Users can sign up, log in, and log out.
-   * Logged in users are able to post reviews
+   * Demo User able to skip signup and explore site with full functionality
    
 
 # 2. Post Reviews
