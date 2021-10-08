@@ -1,6 +1,6 @@
-# Welcome to the howl wiki!
+# Welcome to the Howl wiki!
 
-howl, a yelp clone, is a online directory for discovering local businesses ranging from bars, restaurants, and cafes to hairdressers, spas, and gas stations.
+Howl, a Yelp clone, is a online directory for discovering local businesses ranging from bars, restaurants, and cafes to hairdressers, spas, and gas stations.
 
 # [Database Schema](https://github.com/AftonSlone/howl/wiki/Database-Schema)
 
