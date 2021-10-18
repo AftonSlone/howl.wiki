@@ -21,6 +21,7 @@
 | typeId         | integer     | not null              |
 | ownerId        | integer     | not null              |
 | stateId        | integer     | not null              |
+| loc            | string      | not null              |
 | cityId         | integer     | not null              |
 | street         | string      | not null              |
 | info           | text        | not null              |
